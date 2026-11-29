@@ -97,7 +97,7 @@ token 在金鑰庫裡的 key 帶 client ID（`github:<client ID>:<帳號 ID>`）
 
 ### 帳號一直顯示離線時
 
-選單列顯示 Offline、但網路明明正常：看 App 資料夾（Mac 是 `~/Library/Application Support/com.treuwok.prrunners/`）裡的 `diagnostic.log`。續期失敗、金鑰庫讀不到、掃描時的 API 錯誤都會記在這裡（每行 `Unix 秒 [refresh|scan] 訊息`；只記錯誤種類與訊息，不記 token）。`incorrect_client_credentials` 表示這顆 token 不是目前這個 client ID 發的，帳號會要求重新登入。
+選單列顯示 Offline、但網路明明正常：看 App 資料夾（Mac 是 `~/Library/Application Support/com.treuwok.prrunners/`）裡的 `diagnostic.log`。續期失敗、金鑰庫讀不到、掃描時的 API 錯誤都會記在這裡（每行 `Unix 秒 [refresh|scan] 訊息`；只記錯誤種類與訊息，不記 token。檔案超過 128 KB 就整個改名成 `diagnostic.log.1` 再開新檔，所以最多保留約兩倍上限的歷史，兩個檔案都要看）。`incorrect_client_credentials` 表示這顆 token 不是目前這個 client ID 發的，帳號會要求重新登入。
 
 ### 建置與執行
 
